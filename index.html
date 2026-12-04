@@ -1,10 +1,12 @@
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Habiba Saad - SOC Analyst CV">
-  <title>Habiba Saad | SOC Analyst CV</title>
+  <meta name="description" content="Habiba Saad - Cybersecurity Undergraduate | SOC & Blue Team">
+  <title>Habiba Saad | Cybersecurity CV</title>
   <style>
     :root {
       --ink: #172033;
@@ -31,7 +33,11 @@
       border-top: 5px solid var(--accent);
       box-shadow: 0 8px 28px rgba(20, 35, 55, .09);
     }
-    header { text-align: center; padding-bottom: 13px; border-bottom: 1px solid var(--line); }
+    header {
+      text-align: center;
+      padding-bottom: 13px;
+      border-bottom: 1px solid var(--line);
+    }
     h1 {
       margin: 0;
       color: #111827;
@@ -55,7 +61,19 @@
       color: var(--muted);
       font-size: 8.8pt;
     }
-    a { color: var(--accent); text-decoration: none; overflow-wrap: anywhere; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+    a:focus {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    h2 {
+      break-after: avoid;
+      page-break-after: avoid;
+    }
     a:hover { text-decoration: underline; }
     section { margin-top: 13px; }
     h2 {
@@ -69,7 +87,11 @@
     }
     p { margin: 0; }
     .summary { text-align: left; }
-    .item { margin: 0 0 9px; break-inside: avoid; page-break-inside: avoid; }
+    .item {
+      margin: 0 0 9px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
     .item:last-child { margin-bottom: 0; }
     .topline {
       display: flex;
@@ -78,8 +100,16 @@
       gap: 8px 14px;
       flex-wrap: wrap;
     }
-    .item-title { font-weight: 700; color: #172033; }
-    .date { color: var(--muted); font-size: 8.8pt; font-weight: 700; white-space: nowrap; }
+    .item-title {
+      font-weight: 700;
+      color: #172033;
+    }
+    .date {
+      color: var(--muted);
+      font-size: 8.8pt;
+      font-weight: 700;
+      white-space: nowrap;
+    }
     .subline {
       display: flex;
       justify-content: space-between;
@@ -90,23 +120,56 @@
       font-size: 8.9pt;
       font-style: italic;
     }
-    ul { margin: 4px 0 0 17px; padding: 0; }
-    li { margin: 0 0 2px; padding-left: 1px; }
+    ul {
+      margin: 4px 0 0 17px;
+      padding: 0;
+    }
+    li {
+      margin: 0 0 2px;
+      padding-left: 1px;
+    }
     li:last-child { margin-bottom: 0; }
-    .tools { margin-top: 3px; color: var(--muted); font-size: 8.65pt; }
+    .tools {
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 8.65pt;
+    }
     .tools strong { color: #29364a; }
-    .skills { list-style: none; margin: 0; }
+    .skills {
+      list-style: none;
+      margin: 0;
+    }
     .skills li { margin-bottom: 4px; }
-    .skill-label { color: #172033; font-weight: 700; }
-    .credential-link { white-space: nowrap; font-size: 8.4pt; font-weight: 700; }
+    .skill-label {
+      color: #172033;
+      font-weight: 700;
+    }
+    .credential-link {
+      white-space: nowrap;
+      font-size: 8.4pt;
+      font-weight: 700;
+    }
     @page { size: A4; margin: 12mm 13mm; }
     @media print {
-      body { padding: 0; background: #fff; font-size: 9.3pt; line-height: 1.3; }
-      .resume { max-width: none; padding: 0; border: 0; box-shadow: none; }
+      body {
+        padding: 0;
+        background: #fff;
+        font-size: 9.3pt;
+        line-height: 1.3;
+      }
+      .resume {
+        max-width: none;
+        padding: 0;
+        border: 0;
+        box-shadow: none;
+      }
       header { padding-bottom: 9px; }
       h1 { font-size: 22pt; }
       section { margin-top: 10px; }
-      h2 { margin-bottom: 5px; font-size: 9.8pt; }
+      h2 {
+        margin-bottom: 5px;
+        font-size: 9.8pt;
+      }
       .item { margin-bottom: 7px; }
       .contact { font-size: 8.3pt; }
       a { color: inherit; }
@@ -123,7 +186,7 @@
 <main class="resume">
   <header>
     <h1>HABIBA SAAD</h1>
-    <div class="headline">CYBER SECURITY | SOC &amp; BLUE TEAM</div>
+    <div class="headline">CYBER SECURITY | SOC ANALYST | BLUE TEAM</div>
     <div class="contact">
       <span>Cairo, Egypt</span>
       <span><a href="tel:+201080657075">01080657075</a></span>
@@ -135,19 +198,19 @@
   <section aria-labelledby="profile">
     <h2 id="profile">Professional Summary</h2>
     <p class="summary">
-      SOC Analyst with hands-on experience in security monitoring, alert and log analysis, threat detection, network forensics, and incident response gained through structured training, security labs, and practical projects. Familiar with Wazuh, Wireshark, Burp Suite, and MITRE ATT&amp;CK, with an analytical approach to investigating security events, identifying threats, and documenting findings.
+      SOC Analyst with practical experience gained through structured training, security labs, and hands-on projects in security monitoring, alert and log analysis, threat detection, network forensics, and incident response. Familiar with Wazuh, Wireshark, Burp Suite, and MITRE ATT&amp;CK, with an analytical approach to investigating security events and documenting findings.
     </p>
   </section>
 
   <section aria-labelledby="training">
-    <h2 id="training">Training Experience</h2>
+    <h2 id="training">Professional Training</h2>
     <div class="item">
       <div class="topline">
-        <span class="item-title">Cybersecurity Trainee — National Telecommunication Institute (NTI)</span>
+        <span class="item-title">Cybersecurity Academy — National Telecommunication Institute (NTI)</span>
         <span class="date">2026</span>
       </div>
       <div class="subline">
-        <span>Cybersecurity Academy – Undergraduate Level</span>
+        <span>Undergraduate Level | Cybersecurity</span>
         <span>Cairo, Egypt</span>
       </div>
       <ul>
@@ -173,11 +236,12 @@
 
   <section aria-labelledby="projects">
     <h2 id="projects">Selected Projects</h2>
+    <p class="tools" style="margin: 0 0 8px;"><strong>Project demos &amp; updates:</strong> <a class="credential-link" href="https://www.linkedin.com/in/habiba-saad344">View on LinkedIn</a></p>
 
     <div class="item">
       <div class="topline">
         <span class="item-title">NEXUS Cyber-Twin — AI-Powered SOC &amp; Incident Response Platform</span>
-        <span class="date">NTI Program</span>
+        <span class="date">Best Project · NTI Program</span>
       </div>
       <ul>
         <li>Contributed to an AI-powered SOC platform for alert and log analysis, threat-intelligence enrichment, MITRE ATT&amp;CK mapping, detection-rule generation, and simulated containment.</li>
@@ -254,12 +318,28 @@
   </section>
 
   <section aria-labelledby="certifications">
-    <h2 id="certifications">Certifications &amp; Training</h2>
-    <ul>
-      <li><strong>Cybersecurity Academy – Undergraduate Level</strong> — National Telecommunication Institute (NTI), 2026 (60 technical hours, 12 freelance hours) · <a class="credential-link" href="https://drive.google.com/file/d/1PqHn4sUWkSEe-n6mC4RCl2N-EjtVtWLC/view">View Certificate</a></li>
-      <li><strong>Networking Basics</strong> — Cisco Networking Academy, December 2025 · <a class="credential-link" href="https://www.credly.com/earner/earned/share/9114ab93-e1e7-4f6a-99c7-0a32ec9c0f82">View Credential</a></li>
-      <li><strong>Additional Training:</strong> CyberOps — Cisco; CompTIA Security+ Preparation — NetRiders; SANS SEC450 – Blue Team Fundamentals; Fortinet.</li>
-    </ul>
+    <h2 id="certifications">Certifications &amp; Additional Training</h2>
+    <div class="item">
+      <div class="topline">
+        <span class="item-title">Verified Credentials</span>
+      </div>
+      <ul>
+        <li><strong>Networking Basics</strong> — Cisco Networking Academy, December 2025 · <a class="credential-link" href="https://www.credly.com/earner/earned/share/9114ab93-e1e7-4f6a-99c7-0a32ec9c0f82">View Credential</a></li>
+        <li><strong>Cybersecurity Academy — Undergraduate Level</strong> — National Telecommunication Institute (NTI), 2026 (60 technical hours, 12 freelance hours) · <a class="credential-link" href="https://drive.google.com/file/d/1PqHn4sUWkSEe-n6mC4RCl2N-EjtVtWLC/view">View Certificate</a></li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="topline">
+        <span class="item-title">Additional Coursework &amp; Training</span>
+      </div>
+      <ul>
+        <li>CyberOps — Cisco</li>
+        <li>CompTIA Security+ Preparation — NetRiders</li>
+        <li>SANS SEC450 — Blue Team Fundamentals</li>
+        <li>Fortinet training</li>
+      </ul>
+      <p class="tools">These are listed as coursework/training, not as completed certifications.</p>
+    </div>
   </section>
 
   <section aria-labelledby="additional">
