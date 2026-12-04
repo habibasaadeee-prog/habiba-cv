@@ -16,11 +16,8 @@
   --canvas: #eef2f6;
   --soft: #f4f7fa;
 }
-
 * { box-sizing: border-box; }
-
 html { scroll-behavior: smooth; }
-
 body {
   margin: 0;
   padding: 24px 14px;
@@ -28,7 +25,6 @@ body {
   color: var(--ink);
   font: 10pt/1.42 Arial, Helvetica, sans-serif;
 }
-
 .resume {
   width: 100%;
   max-width: 850px;
@@ -38,13 +34,11 @@ body {
   border-top: 5px solid var(--accent);
   box-shadow: 0 8px 28px rgba(20, 35, 55, .09);
 }
-
 header {
   text-align: center;
   padding-bottom: 14px;
   border-bottom: 1px solid var(--line);
 }
-
 h1 {
   margin: 0;
   color: #111827;
@@ -53,7 +47,6 @@ h1 {
   letter-spacing: 1px;
   font-weight: 750;
 }
-
 .headline {
   margin: 7px 0 8px;
   color: var(--accent);
@@ -61,7 +54,6 @@ h1 {
   font-weight: 700;
   letter-spacing: .45px;
 }
-
 .contact {
   display: flex;
   justify-content: center;
@@ -70,22 +62,14 @@ h1 {
   color: var(--muted);
   font-size: 8.8pt;
 }
-
 a {
   color: var(--accent);
   text-decoration: none;
   overflow-wrap: anywhere;
 }
-
 a:hover { text-decoration: underline; }
-
-a:focus {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
-}
-
+a:focus { outline: 2px solid var(--accent); outline-offset: 2px; }
 section { margin-top: 14px; }
-
 h2 {
   margin: 0 0 7px;
   padding-bottom: 4px;
@@ -97,19 +81,14 @@ h2 {
   break-after: avoid;
   page-break-after: avoid;
 }
-
 p { margin: 0; }
-
 .summary { text-align: left; }
-
 .item {
   margin: 0 0 10px;
   break-inside: avoid;
   page-break-inside: avoid;
 }
-
 .item:last-child { margin-bottom: 0; }
-
 .topline {
   display: flex;
   justify-content: space-between;
@@ -117,18 +96,12 @@ p { margin: 0; }
   gap: 5px 14px;
   flex-wrap: wrap;
 }
-
-.item-title {
-  font-weight: 700;
-  color: #172033;
-}
-
+.item-title { font-weight: 700; color: #172033; }
 .date {
   color: var(--muted);
   font-size: 8.6pt;
   font-weight: 700;
 }
-
 .subline {
   display: flex;
   justify-content: space-between;
@@ -139,125 +112,57 @@ p { margin: 0; }
   font-size: 8.8pt;
   font-style: italic;
 }
-
-ul {
-  margin: 4px 0 0 17px;
-  padding: 0;
-}
-
-li {
-  margin: 0 0 2px;
-  padding-left: 1px;
-}
-
+ul { margin: 4px 0 0 17px; padding: 0; }
+li { margin: 0 0 2px; padding-left: 1px; }
 li:last-child { margin-bottom: 0; }
-
 .tools {
   margin-top: 3px;
   color: var(--muted);
   font-size: 8.55pt;
 }
-
 .tools strong { color: #29364a; }
-
-.skills {
-  list-style: none;
-  margin: 0;
-}
-
+.skills { list-style: none; margin: 0; }
 .skills li { margin-bottom: 4px; }
-
-.skill-label {
-  color: #172033;
-  font-weight: 700;
-}
-
-.credential-link {
-  white-space: nowrap;
-  font-size: 8.4pt;
-  font-weight: 700;
-}
-
+.skill-label { color: #172033; font-weight: 700; }
+.credential-link { white-space: nowrap; font-size: 8.4pt; font-weight: 700; }
 .award {
   color: var(--accent);
   font-size: 8.6pt;
   font-weight: 700;
 }
-
-.note {
-  color: var(--muted);
-  font-size: 8.5pt;
-}
-
-@page {
-  size: A4;
-  margin: 12mm 13mm;
-}
-
+.note { color: var(--muted); font-size: 8.5pt; }
+@page { size: A4; margin: 12mm 13mm; }
 @media print {
-  body {
-    padding: 0;
-    background: #fff;
-    font-size: 9.2pt;
-    line-height: 1.32;
-  }
-
-  .resume {
-    max-width: none;
-    padding: 0;
-    border: 0;
-    box-shadow: none;
-  }
-
+  body { padding: 0; background: #fff; font-size: 9.2pt; line-height: 1.32; }
+  .resume { max-width: none; padding: 0; border: 0; box-shadow: none; }
   header { padding-bottom: 9px; }
-
   h1 { font-size: 22pt; }
-
   section { margin-top: 10px; }
-
-  h2 {
-    margin-bottom: 5px;
-    font-size: 9.7pt;
-  }
-
+  h2 { margin-bottom: 5px; font-size: 9.7pt; }
   .item { margin-bottom: 7px; }
-
   .contact { font-size: 8.1pt; }
-
   a { color: inherit; }
-
   a[href^="http"]::after { content: ""; }
 }
-
 @media (max-width: 620px) {
   body { padding: 0; }
-
   .resume { padding: 24px 18px; }
-
   h1 { font-size: 22pt; }
-
   .contact { gap: 5px 10px; }
-
   .topline { gap: 3px 8px; }
 }
 
-/* Projects Section */
-
-.resume-section[aria-labelledby="projects-heading"] {
-  margin-top: 18px;
-}
-
+/* Projects section */
+.resume-section[aria-labelledby="projects-heading"] { margin-top: 18px; }
 .resume-section[aria-labelledby="projects-heading"] .section-title {
   color: var(--accent, #123b63);
   border-bottom: 1px solid #d7e1ea;
   padding-bottom: 6px;
 }
-
 .resume-section[aria-labelledby="projects-heading"] .entry {
   margin: 0 0 13px;
   break-inside: avoid;
 }
-
 .resume-section[aria-labelledby="projects-heading"] .entry-top {
   display: flex;
   justify-content: space-between;
@@ -265,52 +170,42 @@ li:last-child { margin-bottom: 0; }
   gap: 12px;
   flex-wrap: wrap;
 }
-
 .resume-section[aria-labelledby="projects-heading"] .entry-title {
   font-weight: 700;
   color: #18334d;
 }
-
 .resume-section[aria-labelledby="projects-heading"] .entry-date {
   color: #536b80;
   font-size: .88em;
   font-weight: 600;
 }
-
 .resume-section[aria-labelledby="projects-heading"] .bullet-list {
   margin: 5px 0 4px;
   padding-left: 18px;
 }
-
 .resume-section[aria-labelledby="projects-heading"] .meta-inline {
   color: #46596b;
   font-size: .91em;
 }
-
 .resume-section[aria-labelledby="projects-heading"] .inline-link {
   color: #1769aa;
   font-weight: 600;
   text-decoration: none;
 }
-
 .skills-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 8px 18px;
 }
-
 .skills-grid .skill-item {
   font-size: .92rem;
   line-height: 1.45;
   break-inside: avoid;
 }
-
 .skills-grid .skill-item strong { color: #18334d; }
-
 @media (max-width: 650px) {
   .skills-grid { grid-template-columns: 1fr; }
 }
-
 @media print {
   .skills-grid { grid-template-columns: 1fr 1fr; }
 }
@@ -323,7 +218,6 @@ li:last-child { margin-bottom: 0; }
 <header>
 <h1>HABIBA SAAD</h1>
 <div class="headline">SOC ANALYST | CYBERSECURITY | BLUE TEAM</div>
-
 <div class="contact">
 <span>Cairo, Egypt</span>
 <span><a href="tel:+201080657075">01080657075</a></span>
@@ -335,24 +229,21 @@ li:last-child { margin-bottom: 0; }
 <section aria-labelledby="profile">
 <h2 id="profile">Professional Summary</h2>
 <p class="summary">
-Cybersecurity undergraduate focused on SOC operations and Blue Team practices, with hands-on experience gained through NTI training, security labs, and practical projects. Worked on security monitoring, alert and log analysis, PCAP investigation, web application security testing, and incident response fundamentals. Familiar with Wazuh, Wireshark, Burp Suite, and MITRE ATT&amp;CK, with an emphasis on investigating security events, documenting evidence, and communicating findings.
+Cybersecurity undergraduate focused on SOC operations and Blue Team practices, with hands-on experience gained through NTI training, security labs, and practical projects. Experienced in security monitoring, alert triage, log and PCAP analysis, security investigation, web application security testing, and incident response fundamentals. Familiar with core security tools including Wazuh, Wireshark, Burp Suite, Nmap, VirusTotal, and CyberChef, with an emphasis on investigating security events, documenting evidence, and communicating findings.
 </p>
 </section>
 
 <section aria-labelledby="training">
 <h2 id="training">Professional Training</h2>
-
 <div class="item">
 <div class="topline">
 <span class="item-title">Cybersecurity Academy — National Telecommunication Institute (NTI)</span>
 <span class="date">2026</span>
 </div>
-
 <div class="subline">
 <span>Undergraduate Level | Cybersecurity</span>
 <span>Cairo, Egypt</span>
 </div>
-
 <ul>
 <li>Completed 60 technical training hours and 12 freelance hours through practical labs, projects, and security investigations.</li>
 <li>Practiced security monitoring, threat detection, network security, and incident response in controlled lab environments.</li>
@@ -363,13 +254,11 @@ Cybersecurity undergraduate focused on SOC operations and Blue Team practices, w
 
 <section aria-labelledby="education">
 <h2 id="education">Education</h2>
-
 <div class="item">
 <div class="topline">
 <span class="item-title">Egyptian Russian University</span>
 <span class="date">Expected Graduation: 2027</span>
 </div>
-
 <div class="subline">
 <span>Faculty of Artificial Intelligence — Cyber Security Program</span>
 </div>
@@ -384,14 +273,10 @@ Cybersecurity undergraduate focused on SOC operations and Blue Team practices, w
 <span class="entry-title">NEXUS Cyber-Twin — AI-Powered SOC &amp; Incident Response Platform</span>
 <span class="entry-date">Best Project – NTI Program</span>
 </div>
-
 <ul class="bullet-list">
 <li>AI-powered SOC and incident response platform for alert/log analysis, threat intel enrichment, MITRE ATT&amp;CK mapping, detection rule generation, and simulated containment.</li>
 </ul>
-
-<div class="meta-inline">
-<strong>Key Areas:</strong> SOC Operations, Incident Response, Threat Intelligence, SIEM, SOAR, MITRE ATT&amp;CK, Digital Twins
-</div>
+<div class="meta-inline"><strong>Key Areas:</strong> SOC Operations, Incident Response, Threat Intelligence, SIEM, SOAR, MITRE ATT&amp;CK, Digital Twins</div>
 </div>
 
 <div class="entry">
@@ -402,14 +287,10 @@ Network Forensics &amp; Incident Response Investigation: IcedID and Cobalt Strik
 </span>
 <span class="entry-date">PCAP Investigation</span>
 </div>
-
 <ul class="bullet-list">
 <li>PCAP forensic investigation of an IcedID and Cobalt Strike infection covering host identification, C2/exfiltration/AD recon analysis, IOCs, MITRE ATT&amp;CK mapping, and containment.</li>
 </ul>
-
-<div class="meta-inline">
-<strong>Tools:</strong> Wireshark, CyberChef, VirusTotal, MITRE ATT&amp;CK
-</div>
+<div class="meta-inline"><strong>Tools:</strong> Wireshark, CyberChef, VirusTotal, MITRE ATT&amp;CK</div>
 </div>
 
 <div class="entry">
@@ -420,14 +301,10 @@ OWASP Juice Shop Penetration Testing
 </span>
 <span class="entry-date">Web Security Assessment</span>
 </div>
-
 <ul class="bullet-list">
 <li>Web penetration test of OWASP Juice Shop targeting SQLi, XSS, CSRF, broken access control, and misconfigurations via Burp Suite, with PoC evidence and remediation steps.</li>
 </ul>
-
-<div class="meta-inline">
-<strong>Tools:</strong> Burp Suite, OWASP Juice Shop, OWASP Top 10, HTTP, WebSockets
-</div>
+<div class="meta-inline"><strong>Tools:</strong> Burp Suite, OWASP Juice Shop, OWASP Top 10, HTTP, WebSockets</div>
 </div>
 
 <div class="entry">
@@ -435,14 +312,10 @@ OWASP Juice Shop Penetration Testing
 <span class="entry-title">Wazuh-Based Home SOC Lab: Security Monitoring &amp; Threat Detection</span>
 <span class="entry-date">Home Lab</span>
 </div>
-
 <ul class="bullet-list">
 <li>Wazuh home SOC lab monitoring Windows and Ubuntu 22.04 for failed logins, brute-force attacks (MITRE T1110.001), and file integrity changes.</li>
 </ul>
-
-<div class="meta-inline">
-<strong>Tools:</strong> Wazuh, Windows, Ubuntu 22.04, VMware Workstation, PowerShell, SSH, Hydra, Windows Event Viewer, MITRE ATT&amp;CK, FIM
-</div>
+<div class="meta-inline"><strong>Tools:</strong> Wazuh, Windows, Ubuntu 22.04, VMware Workstation, PowerShell, SSH, Hydra, Windows Event Viewer, MITRE ATT&amp;CK, FIM</div>
 </div>
 
 <div class="entry">
@@ -450,14 +323,10 @@ OWASP Juice Shop Penetration Testing
 <span class="entry-title">Medical RAG System for PFP Physical Therapy Support</span>
 <span class="entry-date">Hackathon Project</span>
 </div>
-
 <ul class="bullet-list">
 <li>Bilingual medical RAG assistant for Patellofemoral Pain using hybrid retrieval and citation checks, served locally through a FastAPI web interface.</li>
 </ul>
-
-<div class="meta-inline">
-<strong>Technologies:</strong> Python, RAG, Gemini, BGE-M3, BM25, PyMuPDF, FastAPI, HTML, CSS, JavaScript
-</div>
+<div class="meta-inline"><strong>Technologies:</strong> Python, RAG, Gemini, BGE-M3, BM25, PyMuPDF, FastAPI, HTML, CSS, JavaScript</div>
 </div>
 
 <div class="entry">
@@ -468,46 +337,34 @@ SQL Injection Attack: Web Application Security Assessment
 </span>
 <span class="entry-date">Web Security Assessment</span>
 </div>
-
 <ul class="bullet-list">
 <li>Web SQL injection assessment covering In-band, Blind, and Out-of-Band techniques with Burp Suite and Python, documenting impact and secure coding fixes.</li>
 </ul>
-
-<div class="meta-inline">
-<strong>Tools:</strong> Burp Suite, Python, SQL Injection, HTTP Request Analysis, Secure Coding
-</div>
+<div class="meta-inline"><strong>Tools:</strong> Burp Suite, Python, SQL Injection, HTTP Request Analysis, Secure Coding</div>
 </div>
 </section>
 
 <section aria-labelledby="skills">
 <h2 id="skills">Technical Skills</h2>
-
 <div class="skills-grid">
-<div class="skill-item"><strong>SOC &amp; Blue Team: </strong>Security Monitoring, Log Analysis, Threat Detection, Incident Response, SIEM (Wazuh), MITRE ATT&amp;CK</div>
-
+<div class="skill-item"><strong>SOC &amp; Blue Team: </strong>Security Monitoring, Alert Triage, Log Analysis, Threat Detection, SIEM (Wazuh), MITRE ATT&amp;CK</div>
+<div class="skill-item"><strong>Security Investigation &amp; Incident Response: </strong>Security Event Investigation, Incident Handling Fundamentals, IOC Analysis, Evidence Documentation</div>
 <div class="skill-item"><strong>Network Security &amp; Forensics: </strong>TCP/IP, Network Traffic Analysis, Wireshark, PCAP Analysis, Network Troubleshooting</div>
-
 <div class="skill-item"><strong>Web Application Security: </strong>OWASP Top 10, SQL Injection, Cross-Site Scripting (XSS), CSRF, Burp Suite</div>
-
-<div class="skill-item"><strong>Security Tools: </strong>Wazuh, Wireshark, Burp Suite, Nmap, VirusTotal, CyberChef</div>
-
+<div class="skill-item"><strong>Security Tools: </strong>Wazuh, Wireshark, Burp Suite, Nmap, VirusTotal, CyberChef, Windows Event Viewer</div>
 <div class="skill-item"><strong>Programming &amp; Scripting: </strong>Python, PHP, SQL, HTML, CSS, PowerShell</div>
-
 <div class="skill-item"><strong>Operating Systems: </strong>Windows, Linux (Ubuntu)</div>
 </div>
 </section>
 
 <section aria-labelledby="certifications">
 <h2 id="certifications">Certifications &amp; Additional Training</h2>
-
 <div class="item">
 <div class="topline">
 <span class="item-title">Verified Credentials</span>
 </div>
-
 <ul>
 <li><strong>Networking Basics</strong> — Cisco Networking Academy, December 2025 · <a class="credential-link" href="https://www.credly.com/earner/earned/share/9114ab93-e1e7-4f6a-99c7-0a32ec9c0f82" rel="noopener noreferrer" target="_blank">View Credential</a></li>
-
 <li><strong>Cybersecurity Academy — Undergraduate Level</strong> — National Telecommunication Institute (NTI), 2026 (60 technical hours, 12 freelance hours) · <a class="credential-link" href="https://drive.google.com/file/d/1PqHn4sUWkSEe-n6mC4RCl2N-EjtVtWLC/view" rel="noopener noreferrer" target="_blank">View Certificate</a></li>
 </ul>
 </div>
@@ -516,19 +373,17 @@ SQL Injection Attack: Web Application Security Assessment
 <div class="topline">
 <span class="item-title">Additional Coursework &amp; Training</span>
 </div>
-
 <ul>
 <li>CyberOps — Cisco</li>
 <li>CompTIA Security+ Preparation — NetRiders</li>
 <li>SANS SEC450 — Blue Team Fundamentals</li>
-<li>Fortinet training</li>
+<li>Fortinet</li>
 </ul>
 </div>
 </section>
 
 <section aria-labelledby="additional">
 <h2 id="additional">Additional Information</h2>
-
 <ul class="skills">
 <li><span class="skill-label">Professional Skills:</span> Analytical Thinking, Problem Solving, Attention to Detail, Team Collaboration, Communication, Time Management, Self-Learning</li>
 <li><span class="skill-label">Languages:</span> Arabic, English, French (Basic comprehension)</li>
